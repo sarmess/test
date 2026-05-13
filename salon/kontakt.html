@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kontakt</h1>
+    <nav>
+        <a href="index.html">Početna</a>
+        <a href="usluge.html">Usluge</a>
+        <a href="kontakt.html">Kontakt</a>
+    </nav>
+</header>
+
+<section class="card contact-info">
+    <p>Danilo Adamov</p>
+    <p>Adresa: Trg oslobodjenja 3</p>
+    <p>Telefon: 013 745-663</p>
+
+    <button onclick="prikaziRadnoVreme()">Radno vreme</button>
+    <p id="radnoVreme"></p>
+</section>
+
+<section class="card">
+    <h2>Zakaži termin</h2>
+    
+    <form onsubmit="zakazi(event)">
+        <input type="text" placeholder="Ime" required>
+        
+        <select required>
+            <option value="">Izaberi uslugu</option>
+            <option>Obično Muško šišanje</option>
+            <option>Muško šišanje sa pranjem kose</option>
+            <option>Muško šišanje(Fade)</option>
+            <option>Žensko šišanje</option>
+            <option>Farbanje</option>
+            <option>Feniranje</option>
+        </select>
+        
+        <input type="date" required>
+        
+        <button type="submit">Zakaži</button>
+    </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
